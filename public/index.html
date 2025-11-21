@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Workiz - New Create a job</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="topbar">
+        <div class="badges">
+          <span class="badge badge-won">Won</span>
+          <span class="badge badge-lost">Lost</span>
+        </div>
+        <h1 class="title">NEW Create a job</h1>
+      </header>
+
+      <form id="jobForm" class="card-grid">
+        <section class="card">
+          <h2>Client details</h2>
+          <div class="row two">
+            <input name="firstName" placeholder="First name" required />
+            <input name="lastName" placeholder="Last name" />
+          </div>
+          <input name="phone" placeholder="Phone" />
+          <input name="email" placeholder="Email (optional)" />
+        </section>
+
+        <section class="card">
+          <h2>Job details</h2>
+          <div class="row two">
+            <select name="jobType">
+              <option value="">Job type</option>
+              <option>Installation</option>
+              <option>Repair</option>
+              <option>Inspection</option>
+            </select>
+            <select name="jobSource">
+              <option value="">Job source</option>
+              <option>Phone</option>
+              <option>Website</option>
+              <option>Referral</option>
+            </select>
+          </div>
+          <textarea name="jobDescription" placeholder="Job description (optional)"></textarea>
+        </section>
+
+        <section class="card">
+          <h2>Service location</h2>
+          <input name="address" placeholder="Address" />
+          <input name="city" placeholder="City" />
+          <input name="state" placeholder="State" />
+          <div class="row two">
+            <input name="zip" placeholder="Zip code" />
+            <select name="area">
+              <option value="">Area</option>
+              <option>North</option>
+              <option>Center</option>
+              <option>South</option>
+            </select>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Scheduled</h2>
+          <input type="date" name="startDate" placeholder="Start date" />
+          <div class="row two">
+            <input type="time" name="startTime" placeholder="Start time" />
+            <input type="time" name="endTime" placeholder="End time" />
+          </div>
+          <div class="row">
+            <select name="testSelect">
+              <option>Test select</option>
+              <option>Option A</option>
+              <option>Option B</option>
+            </select>
+          </div>
+        </section>
+
+        <div class="actions">
+          <button type="submit" class="primary">Create deal in Pipedrive</button>
+          <span id="status" class="status" aria-live="polite"></span>
+        </div>
+      </form>
+    </main>
+    <script src="main.js" defer></script>
+  </body>
+  </html>
+
+
